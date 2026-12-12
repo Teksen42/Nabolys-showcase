@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg?v=1" width="100%" alt="Nabolys. Emergency preparedness for Android and iPhone that works without the network. Own project with over 2,300 automated tests." />
+  <img src="assets/banner.svg?v=2" width="100%" alt="Nabolys. Emergency preparedness for Android and iPhone that works without the network. Own project with over 2,300 automated tests." />
 </p>
 
 <p align="center">
-  <a href="https://nabolys.azurewebsites.net"><img src="assets/btn-site.svg?v=1" height="44" alt="Website: nabolys.azurewebsites.net" /></a>
+  <a href="https://nabolys.azurewebsites.net"><img src="assets/btn-site.svg?v=2" height="44" alt="Website: nabolys.azurewebsites.net" /></a>
 </p>
 
 > This repository shows the project. The source code is not public. Read more about the app on its website: [nabolys.azurewebsites.net](https://nabolys.azurewebsites.net/).
