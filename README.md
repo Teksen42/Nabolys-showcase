@@ -1,12 +1,10 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg?v=1" width="100%" alt="Nabolys. Emergency preparedness for Android and iPhone that works without the network. Own project with over 2,300 automated tests." />
+</p>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:111111,100:E8590C&text=Nabolys&fontAlign=50&fontAlignY=36&fontColor=FFFFFF&fontSize=60&desc=Emergency%20preparedness%20that%20works%20without%20the%20network&descAlign=50&descAlignY=60&descSize=18" alt="Nabolys banner" width="100%" />
-
-  <img src="https://img.shields.io/badge/Own%20project-Yasir%20Lokman%20Teksen-111111?style=for-the-badge" alt="Own project" />
-  <img src="https://img.shields.io/badge/Platform-Android%20%C2%B7%20iPhone-E8590C?style=for-the-badge" alt="Android and iPhone" />
-  <img src="https://img.shields.io/badge/Status-in%20development-E5A000?style=for-the-badge" alt="In development" />
-
-</div>
+<p align="center">
+  <a href="https://nabolys.azurewebsites.net"><img src="assets/btn-site.svg?v=1" height="44" alt="Website: nabolys.azurewebsites.net" /></a>
+</p>
 
 > This repository shows the project. The source code is not public. Read more about the app on its website: [nabolys.azurewebsites.net](https://nabolys.azurewebsites.net/).
 
@@ -49,22 +47,22 @@ The MVP is built, and the app is on its way to the App Store and Google Play. Se
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET%2010%20%2F%20ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10 and ASP.NET Core" />
-  <img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square" alt="SignalR" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/Bluetooth%20LE-0082FC?style=flat-square&logo=bluetooth&logoColor=white" alt="Bluetooth LE" />
-  <img src="https://img.shields.io/badge/SQL%20Server%20%2F%20Azure%20SQL-CC2927?style=flat-square" alt="SQL Server and Azure SQL" />
-  <img src="https://img.shields.io/badge/SQLite%20%2F%20SQLCipher-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite and SQLCipher" />
-  <img src="https://img.shields.io/badge/Azure%20App%20Service-0078D4?style=flat-square" alt="Azure App Service" />
-  <img src="https://img.shields.io/badge/Azure%20Key%20Vault-0078D4?style=flat-square" alt="Azure Key Vault" />
-  <img src="https://img.shields.io/badge/Entra%20ID-0078D4?style=flat-square" alt="Entra ID" />
-  <img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square" alt="Bicep" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/C%23-1d2027?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET%2010%20%2F%20ASP.NET%20Core-1d2027?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10 and ASP.NET Core" />
+  <img src="https://img.shields.io/badge/SignalR-1d2027?style=flat-square" alt="SignalR" />
+  <img src="https://img.shields.io/badge/TypeScript-1d2027?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React%20Native-1d2027?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-1d2027?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Kotlin-1d2027?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Swift-1d2027?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/Bluetooth%20LE-1d2027?style=flat-square&logo=bluetooth&logoColor=white" alt="Bluetooth LE" />
+  <img src="https://img.shields.io/badge/SQL%20Server%20%2F%20Azure%20SQL-1d2027?style=flat-square" alt="SQL Server and Azure SQL" />
+  <img src="https://img.shields.io/badge/SQLite%20%2F%20SQLCipher-1d2027?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite and SQLCipher" />
+  <img src="https://img.shields.io/badge/Azure%20App%20Service-1d2027?style=flat-square" alt="Azure App Service" />
+  <img src="https://img.shields.io/badge/Azure%20Key%20Vault-1d2027?style=flat-square" alt="Azure Key Vault" />
+  <img src="https://img.shields.io/badge/Entra%20ID-1d2027?style=flat-square" alt="Entra ID" />
+  <img src="https://img.shields.io/badge/Bicep-1d2027?style=flat-square" alt="Bicep" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-1d2027?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 | Part | What it uses |
